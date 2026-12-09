@@ -1,0 +1,36 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build",
+            "type": "shell",
+            "command": "cargo build --release",
+            "group": { "kind": "build", "isDefault": true },
+            "problemMatcher": ["$rustc"]
+        },
+        {
+            "label": "generate (тест, 1 млн строк)",
+            "type": "shell",
+            "command": "./target/release/generate",
+            "args": ["temperatures.txt", "1000000"],
+            "dependsOn": "build",
+            "problemMatcher": []
+        },
+        {
+            "label": "generate (миллиард строк)",
+            "type": "shell",
+            "command": "./target/release/generate",
+            "args": ["temperatures.txt", "1000000000"],
+            "dependsOn": "build",
+            "problemMatcher": []
+        },
+        {
+            "label": "sum (суммирование)",
+            "type": "shell",
+            "command": "./target/release/sum",
+            "args": ["temperatures.txt"],
+            "dependsOn": "build",
+            "problemMatcher": []
+        }
+    ]
+}

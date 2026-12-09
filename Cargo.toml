@@ -1,0 +1,12 @@
+[package]
+name = "temp_sum"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "generate"
+path = "src/bin/generate.rs"
+
+[[bin]]
+name = "sum"
+path = "src/bin/sum.rs"

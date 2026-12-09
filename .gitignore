@@ -1,0 +1,9 @@
+# Артефакты сборки Rust
+/target
+
+# Большой тестовый файл (19.8 GB, генерируется через `generate`)
+/temperatures.txt
+
+# Временные файлы генератора (атомарная запись tmp -> rename)
+temperatures.txt.*.tmp
+*.tmp

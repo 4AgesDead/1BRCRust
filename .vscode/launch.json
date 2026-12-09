@@ -1,0 +1,29 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "lldb",
+            "request": "launch",
+            "name": "generate (миллиард строк)",
+            "program": "${workspaceFolder}/target/release/generate",
+            "args": ["temperatures.txt", "1000000000"],
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "type": "lldb",
+            "request": "launch",
+            "name": "generate (тест, 1 млн строк)",
+            "program": "${workspaceFolder}/target/release/generate",
+            "args": ["temperatures.txt", "1000000"],
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "type": "lldb",
+            "request": "launch",
+            "name": "sum (суммирование)",
+            "program": "${workspaceFolder}/target/release/sum",
+            "args": ["temperatures.txt"],
+            "cwd": "${workspaceFolder}"
+        }
+    ]
+}
